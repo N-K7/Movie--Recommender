@@ -1,0 +1,15 @@
+Metadata-Version: 2.4
+Name: src
+Version: 0.0.1
+Summary: MOVIE RECOMMENDER SYSTEM
+Author: Nanda Kishore
+Author-email: nandakishoreks123@gmail.com
+Requires-Python: >=3.10c
+Description-Content-Type: text/markdown
+Requires-Dist: streamlit
+Dynamic: author
+Dynamic: author-email
+Dynamic: description-content-type
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
