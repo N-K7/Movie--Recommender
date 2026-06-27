@@ -5,8 +5,8 @@ FILE_ID = "YOUR_FILE_ID"
 OUTPUT = "artifacts/similarity.pkl"
 
 if not os.path.exists(OUTPUT):
-    url = f"https://drive.google.com/uc?id={FILE_ID}"
-    gdown.download(1fzZEm88yYot8OomFANIUk8pojGSB1Ncp, OUTPUT, quiet=False)
+    url = "https://drive.google.com/uc?id=1fzZEm88yYot8OomFANIUk8pojGSB1Ncp"
+    gdown.download(url, OUTPUT, quiet=False)
 
 import pickle
 import streamlit as st
